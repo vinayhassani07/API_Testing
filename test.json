@@ -1,0 +1,35 @@
+{
+  "name": "Jane Smith",
+  "age": 28,
+  "isDeveloper": true,
+  "skills": [
+    {
+      "name": "Python",
+      "experience": "5 years",
+      "certifications": ["PCEP", "PCAP"]
+    },
+    {
+      "name": "JavaScript",
+      "experience": "3 years",
+      "certifications": ["React", "Node.js"]
+    }
+  ],
+  "projects": [
+    {
+      "title": "E-commerce Website",
+      "description": "Developed a full-stack e-commerce platform.",
+      "technologies": ["Django", "React", "PostgreSQL"]
+    },
+    {
+      "title": "Data Analysis Tool",
+      "description": "Created a tool for analyzing large datasets.",
+      "technologies": ["Pandas", "Matplotlib", "SQL"]
+    }
+  ],
+  "address": {
+    "street": "456 Elm St",
+    "city": "San Francisco",
+    "state": "CA",
+    "zipCode": "94107"
+  }
+}
